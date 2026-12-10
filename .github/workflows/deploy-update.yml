@@ -1,0 +1,13 @@
+name: Dashboard Update (independent fork)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require reviewed fork update
+        run: |
+          echo "::error::Automatic upstream replacement is disabled. Merge and review upstream changes manually."
+          exit 1
