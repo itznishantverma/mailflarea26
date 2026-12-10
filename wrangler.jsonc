@@ -1,6 +1,6 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "mailflarea",
+	"name": "mailflarea26",
 	"main": "./worker.ts",
 	"compatibility_date": "2026-05-20",
 	"keep_vars": true,
@@ -18,7 +18,7 @@
 	"services": [
 		{
 			"binding": "WORKER_SELF_REFERENCE",
-			"service": "mailflarea",
+			"service": "mailflarea26",
 		},
 	],
 	"durable_objects": {
@@ -82,7 +82,6 @@
 			"binding": "DB",
 			"database_name": "mailflare",
 			"migrations_dir": "drizzle/migrations",
-			"database_id": "ba118d06-8e25-4394-b664-2cc9fb2aa0bb",
 		},
 	],
 	"r2_buckets": [
